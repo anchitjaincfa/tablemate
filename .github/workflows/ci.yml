@@ -1,1 +1,20 @@
-name: CI\non:\n  push:\n    branches: [main, foundation]\n  pull_request:\n  workflow_dispatch:\njobs:\n  build:\n    runs-on: ubuntu-24.04\n    steps:\n      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683\n      - uses: actions/setup-node@1e60f620b9541dca7e6e7f7d8f7d4a7f3d4f1f2a\n        with:\n          node-version: 22\n          cache: npm\n      - run: npm install\n      - run: npm run build
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install
+      - run: npm run build
