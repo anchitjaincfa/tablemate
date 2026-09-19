@@ -1,1 +1,8 @@
-import {createRoot} from "react-dom/client"; import {transitionFixture} from "./fixtures"; import {applyEvent,emptyProjection} from "./projection"; import "./style.css";\nconst projection=transitionFixture.reduce((s,e,i)=>applyEvent(s,e,`fixture-${i+1}`),emptyProjection());\nfunction App(){return <main><p className="eyebrow">TABLEMATE / FOUNDATION</p><h1>Find your next table.</h1><p className="lede">A transparent matchmaking board with an explicit event contract.</p><section className="grid"><article><span>{projection.players.length}</span><small>players in fixture</small></article><article><span>{projection.matches.filter(m=>m.status==="confirmed").length}</span><small>confirmed matches</small></article></section><p className="note">Reality ledger: this slice is fixture-backed; no auth, persistence, or network claims.</p></main>}\ncreateRoot(document.getElementById("root")!).render(<App/>);
+import { createRoot } from "react-dom/client";
+import "./style.css";
+
+function App() {
+  return <main className="shell"><p className="eyebrow">TABLEMATE · DEMO</p><h1>Find your people over a great game.</h1><p className="lede">A local-only prototype for making board-game nights easier to join.</p><a className="button" href="/board">Explore the demo</a></main>;
+}
+
+createRoot(document.getElementById("root")!).render(<App />);
