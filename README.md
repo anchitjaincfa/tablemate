@@ -1,2 +1,1 @@
-# tablemate
-Tablemate: an honest, local-only board-game matchmaking demo
+# Tablemate\n\nFoundation slice: fixture-backed Vite/React/TypeScript shell.\n\n## Reality ledger\n\nImplemented: event schemas, deterministic projection, capability matrix, transition fixture, static UI, route registry, security headers, and CI.\n\nAbsent by design: auth, persistence, network APIs, matchmaking algorithms, notifications, and production claims.

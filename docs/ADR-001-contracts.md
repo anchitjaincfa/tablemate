@@ -1,0 +1,1 @@
+# ADR-001: event contracts are the boundary\n\nStatus: accepted (2026-09-18). Events are validated with Zod and reduced into projection DTOs. This keeps UI state deterministic and transitions testable. Schema, fixture, and reality ledger change together.
